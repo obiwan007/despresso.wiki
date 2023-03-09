@@ -32,18 +32,19 @@ despresso supports the following peripheral devices:
 The app connects to the first device that was found per device type. If multiple DE1s are available the app 
 Selecting devices isn’t supported (yet).
 
-#Limitations
+# Limitations
 The app is developed for Android and iOS. Still there are some platform-specific limitations. 
-##Background tasks
+
+## Background tasks
 iOS heavily limits background tasks. So the MQTT and the webservice will only work if the screen is on and the app is active on it. This cannot be changed.
 However there is a screensaver workaround in place which will will dimm the screen.
 You could prevent the lockscreen from going live - Settings/Brightness…/Do not let tablet go to…
 
-#Problem solving
-##My machine or scale doesn’t connect.
+# Problem solving
+## My machine or scale doesn’t connect.
 Check if the Decent app is still running in the background. If a device is already connected it will not connect to the despresso app.
 (Check Android task manager or iOS app switcher, in case you see the app, close it).
-#Disclaimer
+# Disclaimer
 This app has no relation to the espresso machine manufacturer Decent. It is developed as a hobby project. So expectations should be accordingly.
 
 In the beginning of the project a crowdfunding campaign was started to cover external costs as app store fees and test devices. There is no pledge needed to get access to the app.
