@@ -12,3 +12,7 @@ You can find the IP adress eigher via taking a look into your wifi router config
 
 ## REST API
 
+## Security Warning
+
+There is NO security at all. All network trafic is unencrypted. No authentication is happening.
+So make sure that this feature is only activated if you are in your local network. Do not port-forward without any VPN!
