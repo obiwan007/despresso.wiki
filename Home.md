@@ -9,5 +9,5 @@ We will appreciate funding for this project to add support for more devices etc.
 
 Table of content
 
-* [Global descriptions abotu our beta testing phase](https://github.com/obiwan007/despresso/wiki/Home-of-despresso)
+* [Global descriptions about our beta testing phase](https://github.com/obiwan007/despresso/wiki/Home-of-despresso)
 * [Features](Features)
