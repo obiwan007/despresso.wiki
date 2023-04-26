@@ -57,16 +57,43 @@ Please use the official DE1 app. despresso doesn't offer this functionality.
 # How do I backup/transfer my settings? 
 
 # How can I import my settings from the DE1 app?
+At the moment there is no option to import previous shots planned. Visualizer.coffee might be a good solution for previous shots. 
+Check the videos and descriptions how to import profiles.
+
+If you are a developer, feel free supporting us to bring this feature to live. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
 
 # Why are there not more supported languages?
 Because we don't speak more 😉 If your language is missing and you're willing to help with translations, please reach out to us. We use a tool called Localize that allows easy translations without programming knowledge.
 
+# How do I use the REST API?
+Endpoint: http://YOUR_IP:8888/api/state
+
+You can use GET to get the state or POST the following payload:
+switch on:
+```json
+{
+    "state": "idle",
+    "subState": "no_state"
+}
+```
+
+switch off:
+```json
+
+{
+    "state": "sleep",
+    "subState": "no_state"
+}
+```
+
 # How do I get my DE1 state in Home Assistant?
 Enable MQTT in the settings and add the following snippet to your HA config:
 
-`mqtt:
+```yaml
+mqtt:
   sensor:
     - name: "despresso state"
       state_topic: "0/despresso/de1/status"
     - name: "despresso substate"
-      state_topic: "0/despresso/de1/substatus"`
+      state_topic: "0/despresso/de1/substatus"
+```
