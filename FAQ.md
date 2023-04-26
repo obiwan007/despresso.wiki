@@ -4,7 +4,7 @@ No, despresso is a community-driven project, lead by Markus Miertschink.
 # Will despresso replace the DE1 app?
 No, this is an alternative app to use the Decent espresso machine
 
-#What is a recipe?
+# What is a recipe?
 A recipe is a profile, data about input and output weight, temperature adjustments as well as settings for steam and hot water.
 
 # Where do I find the profiles?
@@ -22,3 +22,51 @@ In the profile view you can select "visualizer code". In the prompt you add your
 
 # The app connects to the wrong scale!
 At the moment the app connects to the first DE1 and scale it finds. There is the plan to support multiple scales and define one as brewing scale. If you are a developer, feel free supporting us to bring this feature faster. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
+
+# I'm missing the steam tab!
+The steam tab is only visible if milk is part of you recipe. Go to the
+
+# I'm missing the flush tab!
+
+# Where is the advanced editor?
+It is still in the works, but will be added in future versions. If you are a developer, feel free supporting us to bring this feature faster. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
+
+# Where is the d-flow editor?
+It is still in the works, but will be added in future versions. If you are a developer, feel free supporting us to bring this feature faster. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
+
+# How do I clean/descale?
+It is still in the works, but will be added in future versions. If you are a developer, feel free supporting us to bring this feature faster. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
+
+# Does it work with the included tablet?
+Yes, but since it doesn't have the playstore installed, it needs to be downloaded here: [https://github.com/obiwan007/despresso/releases](https://github.com/obiwan007/despresso/releases)
+
+# How do I install despresso on the included tablet (teclast)?
+_to be added_
+
+# How do I install despresso on the included tablet (teclast)?
+
+# How do I install despresso?
+
+# How do I upload shots to visualizer?
+
+# My DE1 or scale doesn't connect
+
+# How do I upgrade my Decent firmware?
+Please use the official DE1 app. despresso doesn't offer this functionality.
+
+# How do I backup/transfer my settings? 
+
+# How can I import my settings from the DE1 app?
+
+# Why are there not more supported languages?
+Because we don't speak more 😉 If your language is missing and you're willing to help with translations, please reach out to us. We use a tool called Localize that allows easy translations without programming knowledge.
+
+# How do I get my DE1 state in Home Assistant?
+Enable MQTT in the settings and add the following snippet to your HA config:
+
+`mqtt:`
+  `sensor:`
+    `- name: "despresso state"`
+      `state_topic: "0/despresso/de1/status"`
+    `- name: "despresso substate"`
+      `state_topic: "0/despresso/de1/substatus""`
