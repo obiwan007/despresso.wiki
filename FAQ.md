@@ -22,6 +22,7 @@ A recipe is a profile, data about input and output weight, temperature adjustmen
 Where do I find the profiles?
 </summary>
 To find the profiles you need to edit a recipe or create a new one.
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9t9nQ6yElOM/0.jpg)](https://www.youtube.com/watch?v=9t9nQ6yElOM)
 </details>
 <details>
 <summary>
