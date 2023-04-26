@@ -22,7 +22,8 @@ A recipe is a profile, data about input and output weight, temperature adjustmen
 Where do I find the profiles?
 </summary>
 To find the profiles you need to edit a recipe or create a new one.
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/9t9nQ6yElOM/0.jpg)](https://www.youtube.com/watch?v=9t9nQ6yElOM)
+##Video
+[![Profiles Video](https://img.youtube.com/vi/9t9nQ6yElOM/0.jpg)](https://www.youtube.com/watch?v=9t9nQ6yElOM
 </details>
 <details>
 <summary>
@@ -35,15 +36,7 @@ Open a recipe and select the profile you want to edit and click ""edit"" in the 
 How do I import a profile from Visualizer.coffee?
 </summary>
 In the profile view you can select "visualizer code". In the prompt you add your 4 digit code you received from the sharing function on visualizer.coffee
-<iframe
-    width="640"
-    height="480"
-    src="https://youtu.be/9t9nQ6yElOM"
-    frameborder="0"
-    allow="autoplay; encrypted-media"
-    allowfullscreen
->
-</iframe>
+
 </details>
 <details>
 <summary>
