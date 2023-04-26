@@ -5,7 +5,7 @@ No, despresso is a community-driven project, lead by Markus Miertschink.
 No, this is an alternative app to use the Decent espresso machine
 
 # What is a recipe?
-A recipe is a profile, data about input and output weight, temperature adjustments as well as settings for steam and hot water.
+A recipe is a profile, the used beans, data about input and output weight, temperature adjustments as well as settings for steam and hot water.
 
 # Where do I find the profiles?
 To find the profiles you need to edit a recipe or create a new one.
@@ -14,6 +14,8 @@ To find the profiles you need to edit a recipe or create a new one.
 
 # How do I edit profiles?
 Open a recipe and select the profile you want to edit and click ""edit"" in the top right corner. At the moment the app only offers an editor for basic profiles. Advanced profiles and d-flow will follow.
+
+You can also go to the menu, open profiles there and edit a recipe independant of a recipe.
 
 # How do I import a profile from Visualizer.coffee?
 In the profile view you can select "visualizer code". In the prompt you add your 4 digit code you received from the sharing function on visualizer.coffee
@@ -64,7 +66,7 @@ Check the videos and descriptions how to import profiles.
 If you are a developer, feel free supporting us to bring this feature to live. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
 
 # Why are there not more supported languages?
-Because we don't speak more 😉 If your language is missing and you're willing to help with translations, please reach out to us. We use a tool called Localize that allows easy translations without programming knowledge.
+Because we don't speak more 😉 If your language is missing and you're willing to help with translations, please reach out to us. We use a tool called [Localize ](https://localizely.com/) that allows easy translations without programming knowledge.
 
 # How do I use the REST API?
 Endpoint: http://YOUR_IP:8888/api/state
