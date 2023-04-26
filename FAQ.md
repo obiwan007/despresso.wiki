@@ -64,9 +64,9 @@ Because we don't speak more 😉 If your language is missing and you're willing 
 # How do I get my DE1 state in Home Assistant?
 Enable MQTT in the settings and add the following snippet to your HA config:
 
-`mqtt:`
-  `sensor:`
-    `- name: "despresso state"`
-      `state_topic: "0/despresso/de1/status"`
-    `- name: "despresso substate"`
-      `state_topic: "0/despresso/de1/substatus""`
+`mqtt:
+  sensor:
+    - name: "despresso state"
+      state_topic: "0/despresso/de1/status"
+    - name: "despresso substate"
+      state_topic: "0/despresso/de1/substatus"`
