@@ -50,6 +50,7 @@ _to be added_
 # How do I upload shots to visualizer?
 
 # My DE1 or scale doesn't connect
+Check if the Decent app is still running in the background. If a device is already connected it will not connect to the despresso app. (Check Android task manager or iOS app switcher, in case you see the app, close it). If this doesn't help a restart of the devices might work.
 
 # How do I upgrade my Decent firmware?
 Please use the official DE1 app. despresso doesn't offer this functionality.
