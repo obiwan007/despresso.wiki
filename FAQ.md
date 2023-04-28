@@ -45,9 +45,12 @@ Yes, but since it doesn't have the playstore installed, it needs to be downloade
 # How do I install despresso on the included tablet (teclast)?
 _to be added_
 
-# How do I install despresso on the included tablet (teclast)?
-
 # How do I install despresso?
+Android: If you have the Google Play Store installed the easiest way is to download it from there:
+[https://play.google.com/store/apps/details?id=com.mmmedia.despresso](https://play.google.com/store/apps/details?id=com.mmmedia.despresso)
+
+Apple iOS:
+Download the app from the app store. NOTE: The app is currently under review by Apple and not yet public.
 
 # How do I upload shots to visualizer?
 
