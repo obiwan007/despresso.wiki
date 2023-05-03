@@ -50,7 +50,7 @@ Android: If you have the Google Play Store installed the easiest way is to downl
 [https://play.google.com/store/apps/details?id=com.mmmedia.despresso](https://play.google.com/store/apps/details?id=com.mmmedia.despresso)
 
 Apple iOS:
-Download the app from the app store. NOTE: The app is currently under review by Apple and not yet public.
+Download the app from the app store: [https://apps.apple.com/de/app/despresso-for-de1/id1670065281](https://apps.apple.com/de/app/despresso-for-de1/id1670065281)
 
 # How do I upload shots to visualizer?
 
