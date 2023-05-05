@@ -15,7 +15,10 @@ To find the profiles you need to edit a recipe or create a new one.
 # How do I edit profiles?
 Open a recipe and select the profile you want to edit and click ""edit"" in the top right corner. At the moment the app only offers an editor for basic profiles. Advanced profiles and d-flow will follow.
 
-You can also go to the menu, open profiles there and edit a recipe independant of a recipe.
+You can also go to the menu, open profiles there and edit a recipe independent of a recipe.
+
+# How do I remove a recipe?
+Just swipe it to the left and the recipe is deleted. The used profile will not be deleted in this step, so it can be used for new recipes again.
 
 # How do I import a profile from Visualizer.coffee?
 In the profile view you can select "visualizer code". In the prompt you add your 4 digit code you received from the sharing function on visualizer.coffee
@@ -26,9 +29,13 @@ In the profile view you can select "visualizer code". In the prompt you add your
 At the moment the app connects to the first DE1 and scale it finds. There is the plan to support multiple scales and define one as brewing scale. If you are a developer, feel free supporting us to bring this feature faster. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
 
 # I'm missing the steam tab!
-The steam tab is only visible if milk is part of you recipe. Go to the
+The steam tab is only visible if milk is part of you recipe. Go to the recipe and click on the pen to edit it. Scroll down and activate the steam switch.
+
+# I'm missing the hot water tab!
+The hot water tab is only visible if hot water is part of you recipe. Go to the recipe and click on the pen to edit it. Scroll down and activate the hot water switch.
 
 # I'm missing the flush tab!
+Since it is mainly relevant to non-GHC machines, the flush tab is hidden by default. To activate it, open the menu and go to the settings and activate "Show flush" in the "Coffee pouring" settings.
 
 # Where is the advanced editor?
 It is still in the works, but will be added in future versions. If you are a developer, feel free supporting us to bring this feature faster. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
@@ -53,6 +60,7 @@ Apple iOS:
 Download the app from the app store: [https://apps.apple.com/de/app/despresso-for-de1/id1670065281](https://apps.apple.com/de/app/despresso-for-de1/id1670065281)
 
 # How do I upload shots to visualizer?
+Open the menu, go to settings and add your credentials to the settings in "Cloud and Network". The shots are then uploaded automatically.
 
 # My DE1 or scale doesn't connect
 Check if the Decent app is still running in the background. If a device is already connected it will not connect to the despresso app. (Check Android task manager or iOS app switcher, in case you see the app, close it). If this doesn't help a restart of the devices might work.
@@ -61,6 +69,7 @@ Check if the Decent app is still running in the background. If a device is alrea
 Please use the official DE1 app. despresso doesn't offer this functionality.
 
 # How do I backup/transfer my settings? 
+Go to settings / "Backup settings". There you can backup and restore your settings to back them up or transfer them to another device.
 
 # How can I import my settings from the DE1 app?
 At the moment there is no option to import previous shots planned. Visualizer.coffee might be a good solution for previous shots. 
