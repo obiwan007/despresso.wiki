@@ -78,7 +78,7 @@ Check the videos and descriptions how to import profiles.
 If you are a developer, feel free supporting us to bring this feature to live. Here is our repository: [https://github.com/obiwan007/despresso](https://github.com/obiwan007/despresso)
 
 # Why are there not more supported languages?
-Because we don't speak more 😉 If your language is missing and you're willing to help with translations, please reach out to us. We use a tool called [Localize ](https://localizely.com/) that allows easy translations without programming knowledge.
+Because we don't speak more 😉 If your language is missing and you're willing to help with translations, please reach out to us. We use a tool called [Localizely ](https://localizely.com/) that allows easy translations without programming knowledge.
 
 # How do I use the REST API?
 Endpoint: http://YOUR_IP:8888/api/state
