@@ -22,7 +22,7 @@ Just swipe it to the left and the recipe is deleted. The used profile will not b
 
 # How do I import a profile from Visualizer.coffee?
 In the profile view you can select "visualizer code". In the prompt you add your 4 digit code you received from the sharing function on visualizer.coffee
-## Video
+## Video:
 [![Profiles Video](https://img.youtube.com/vi/Bw4eLbjfzgA/0.jpg)](https://www.youtube.com/watch?v=Bw4eLbjfzgA "Profiles Video")
 
 # The app connects to the wrong scale!
@@ -30,6 +30,8 @@ At the moment the app connects to the first DE1 and scale it finds. There is the
 
 # I'm missing the steam tab!
 The steam tab is only visible if milk is part of you recipe. Go to the recipe and click on the pen to edit it. Scroll down and activate the steam switch.
+## Video:
+[![Steam Tab Video](https://img.youtube.com/vi/WMVY2IFCA4c/0.jpg)](https://www.youtube.com/watch?v=WMVY2IFCA4c "Steam Tab Video")
 
 # I'm missing the hot water tab!
 The hot water tab is only visible if hot water is part of you recipe. Go to the recipe and click on the pen to edit it. Scroll down and activate the hot water switch.
