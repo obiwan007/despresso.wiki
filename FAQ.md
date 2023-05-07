@@ -52,7 +52,11 @@ It is still in the works, but will be added in future versions. If you are a dev
 Yes, but since it doesn't have the playstore installed, it needs to be downloaded here: [https://github.com/obiwan007/despresso/releases](https://github.com/obiwan007/despresso/releases)
 
 # How do I install despresso on the included tablet (teclast)?
-_to be added_
+1. Download the latest apk file from the releases area of github: [https://github.com/obiwan007/despresso/releases](https://github.com/obiwan007/despresso/releases)
+2. Open the file on the tablet and install the app
+The same process can be used to update the app. In some cases you need to allow the installation from unknown sources first. This should be set by default on the tablets delivered by Decent.
+## Video:
+[![APK install Video](https://img.youtube.com/vi/Ih-8D7E2OQc/0.jpg)](https://www.youtube.com/watch?v=Ih-8D7E2OQc "APK install")
 
 # How do I install despresso?
 Android: If you have the Google Play Store installed the easiest way is to download it from there:
