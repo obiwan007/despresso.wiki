@@ -20,6 +20,9 @@ You can also go to the menu, open profiles there and edit a recipe independent o
 # How do I remove a recipe?
 Just swipe it to the left and the recipe is deleted. The used profile will not be deleted in this step, so it can be used for new recipes again.
 
+# How does adjusting the temperature work in a recipe?
+If you select a recipe the temperature of the first step is shown as initial temperature. If you now adjust the temperature, all the steps are now shifted/adjusted up or down by this value. This allows the temperature change of all the step with a single click. Similar options are available in the DE1app - it should behave the same way - except that you only adjust the recipe and not the profile itself.
+
 # How do I import a profile from Visualizer.coffee?
 In the profile view you can select "visualizer code". In the prompt you add your 4 digit code you received from the sharing function on visualizer.coffee
 ## Video:
