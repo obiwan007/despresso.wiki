@@ -116,8 +116,12 @@ Enable MQTT in the settings and add the following snippet to your HA config:
 ```yaml
 mqtt:
   sensor:
-    - name: "despresso state"
-      state_topic: "0/despresso/de1/status"
-    - name: "despresso substate"
-      state_topic: "0/despresso/de1/substatus"
+    - state_topic: "despresso/decent/de1/status"
+      name: Decent MQTT Status
+      #json_attributes_topic: "despresso/decent/de1/shot"
+  switch:
+    - command_topic: "despresso/decent/de1/setstatus"
+      payload_off: "sleep"
+      payload_on: "idle"
+      name: decent mqtt switch
 ```
