@@ -115,13 +115,55 @@ Enable MQTT in the settings and add the following snippet to your HA config:
 
 ```yaml
 mqtt:
-  sensor:
-    - state_topic: "despresso/decent/de1/status"
-      name: Decent MQTT Status
-      #json_attributes_topic: "despresso/decent/de1/shot"
   switch:
-    - command_topic: "despresso/decent/de1/setstatus"
+    - command_topic: "despresso/0/de1/setstatus"
       payload_off: "sleep"
       payload_on: "idle"
-      name: decent mqtt switch
+      name: Decent Switch
+      unique_id: sensor.decent_switch
+      state_topic: "despresso/0/de1/status"
+      state_on: "idle"
+      state_off: "sleep"
+  
+  sensor:
+    - state_topic: "despresso/0/de1/status"
+      name: Decent MQTT Status
+      #json_attributes_topic: "despresso/decent/de1/shot"
+
+    - state_topic: "despresso/0/de1/substatus"
+      name: Decent Substatus
+
+    - name: "Decent Espresso Weight"
+      state_topic: "despresso/0/de1/shot"
+      unit_of_measurement: "g"
+      value_template: "{{ value_json.weight }}"
+      unique_id: sensor.decent_espresso_weight
+
+    - name: "Decent Espresso Mix Temperature"
+      state_topic: "despresso/0/de1/shot"
+      suggested_display_precision: 1
+      unit_of_measurement: "°C"
+      value_template: "{{ value_json.mixTemp }}"
+      unique_id: sensor.decent_espresso_mixTemp
+
+    - name: "Decent Espresso Head Temperature"
+      state_topic: "despresso/0/de1/shot"
+      suggested_display_precision: 1
+      unit_of_measurement: "°C"
+      value_template: "{{ value_json.headTemp }}"
+      unique_id: sensor.decent_espresso_headTemp
+      
+    - name: "Decent Espresso Group Pressure"
+      state_topic: "despresso/0/de1/shot"
+      suggested_display_precision: 3
+      unit_of_measurement: "bar"
+      value_template: "{{ value_json.groupPressure }}"
+      unique_id: sensor.decent_espresso_groupPressure
+      
+    - name: "Decent Espresso Group Flow"
+      state_topic: "despresso/0/de1/shot"
+      suggested_display_precision: 2
+      unit_of_measurement: "ml/s"
+      value_template: "{{ value_json.groupFlow }}"
+      unique_id: sensor.decent_espresso_groupFlow
 ```
