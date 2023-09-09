@@ -1,7 +1,7 @@
 # How to install despresso
-Here you can request access: [https://forms.gle/ieqZPcWMxFV5D8p66 ](https://forms.gle/ieqZPcWMxFV5D8p66 )
-* Android: [https://play.google.com/store/apps/details?id=com.mmmedia.despresso](https://play.google.com/store/apps/details?id=com.mmmedia.despresso) or as an APK from [https://github.com/obiwan007/despresso/releases](https://github.com/obiwan007/despresso/releases) (if no Play Store is installed)
-* Apple: https://testflight.apple.com/
+## Updates regarding Beta testing.
+We have a rather filled-up list of beta testers right now - so we are closing the registration for beta testers for now.
+Only Patreon supporters will be able to get access to early beta and alpha versions.
 
 # How to give feedback
 There is a feedback form available: [https://forms.gle/oJXA1tMH3cBYkQCQ9 ](https://forms.gle/oJXA1tMH3cBYkQCQ9 )
