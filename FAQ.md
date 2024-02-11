@@ -36,6 +36,10 @@ The steam tab is only visible if milk is part of you recipe. Go to the recipe an
 ## Video:
 [![Steam Tab Video](https://img.youtube.com/vi/WMVY2IFCA4c/0.jpg)](https://www.youtube.com/watch?v=WMVY2IFCA4c "Steam Tab Video")
 
+# Why is the steam heating takes so long even after the machine is in use for some time.
+If the machine is in eco mode there is no heating going on per default in the steam channel of the system. To make sure the steaming is ready fast you need to set the temperature of the steam **> 130°C.**
+Make sure that your recipe has steam enabled.
+
 # I'm missing the hot water tab!
 The hot water tab is only visible if hot water is part of you recipe. Go to the recipe and click on the pen to edit it. Scroll down and activate the hot water switch.
 
